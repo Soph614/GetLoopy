@@ -33,12 +33,11 @@ public class GetLoopy
         int column = 1;
         for(row = 1; row <= 5; row++)
         {
-            System.out.print("* ");
-            System.out.println();
             for(column = 0; column < row; column++)
             {
                 System.out.print("* ");
             }
+            System.out.println();
         }
         System.out.println();
         System.out.println("TASK 6");
@@ -46,12 +45,12 @@ public class GetLoopy
         // TASK 6
         for(row = 1; row <= 5; row++) // row starts at 5 and counts down until it gets to zero
         {
-            System.out.print("* "); // as it counts it prints an asterick and a space
-            System.out.println(); // this makes whatever's next go to a new line
+            System.out.print("* ");
             for(column = 5; column > row; column = column - 1) // as the outer for loop counts down
             {
                 System.out.print("* ");
             }
+            System.out.println();
         }
         System.out.println();
         System.out.println("TASK 7");
@@ -59,12 +58,11 @@ public class GetLoopy
         // TASK 7
         for(row = 1; row <= 5; row++)
         {
-            System.out.print("* ");
-            System.out.println();
-            for(column = 4; column >= 1; column = column - 1)
+            for(column = 5; column >= 1; column = column - 1)
             {
                 System.out.print("* ");
             }
+            System.out.println();
         }
     }
 }

@@ -15,8 +15,8 @@ public class DieRoller
         boolean done = false;
 
         // print the table header:
-        System.out.println("Roll   Die1   Die2   Die3   Sum  ");
-        System.out.println("---------------------------------");
+        System.out.println("Roll   Die1   Die2   Die3   Sum");
+        System.out.println("-------------------------------");
 
         do
         {
